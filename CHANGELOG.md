@@ -4,6 +4,13 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.2.12](https://github.com/bauer-group/CS-StatusMonitor/compare/v0.2.11...v0.2.12) (2026-12-31)
+
+### 🔧 Maintenance
+
+* **deps:** update base image uptime-kuma [skip ci] ([a0513e0](https://github.com/bauer-group/CS-StatusMonitor/commit/a0513e086cc0064313d809e1ae0d75cf3311ea61))
+* update Dockerfile version to 0.2.11 ([5a8ab03](https://github.com/bauer-group/CS-StatusMonitor/commit/5a8ab03e3010b83d24cbf87c642fc9874d5902ae))
+
 ## [0.2.11](https://github.com/bauer-group/CS-StatusMonitor/compare/v0.2.10...v0.2.11) (2026-12-02)
 
 ### 🔧 Maintenance
